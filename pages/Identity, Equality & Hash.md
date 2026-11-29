@@ -22,6 +22,8 @@ tags:: [[Program Language Glossary]]
 		  logseq.order-list-type:: number
 		- 传递性 (Transitive) : 如果 `o1 等于 o2` 和 `o2 等于 o3` 为 `true` , 则 `o1 等于 o3` 也为 `true` .
 		  logseq.order-list-type:: number
+		- 一致性 (Consistent) : 如果没有修改影响 `Equality` 的信息, 多次调用 `Equality` 方法应该返回一致的结果.
+		  logseq.order-list-type:: number
 - ## Hash (哈希)
 	- Hash (哈希) 是把 **一个对象** 转换为 **某个整数** 的过程.
 		- 这个得到的整数, 通常被称为 `Hash` / `Hash Value` / `Hash Code` / Hash 值 / 哈希值.
@@ -44,6 +46,7 @@ tags:: [[Program Language Glossary]]
 		- Swift 使用 `ObjectIdentifier` 类型获取.
 		- Dart 使用 `identityHashCode()` 函数获取.
 		- Java 使用 `System.identityHashCode()` 方法获取.
+			- 参见: [[Java Class - System: identityHashCode()]]
 - ## Equality & Hash
 	- 参考:
 		- [Dart API - Object - hashCode property](https://api.dart.dev/dart-core/Object/hashCode.html)

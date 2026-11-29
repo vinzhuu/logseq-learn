@@ -1,23 +1,25 @@
 tags:: [[面试重点]], [[Java]], [[JVM]]
 ---
 
-- ## 问题
-	- 内存占用 暴涨/极高
+- ## Roadmap
+	- 内存问题:
 	  logseq.order-list-type:: number
-	- 内存溢出
+		- 内存占用 暴涨/极高
+		  logseq.order-list-type:: number
+		- [[JVM OOM]]
+		  logseq.order-list-type:: number
+		- 内存泄露
+		  logseq.order-list-type:: number
+			- 对象未正常释放，且垃圾回收器没有回收。
+	- CPU 问题:
 	  logseq.order-list-type:: number
-	- 内存泄露
-	  logseq.order-list-type:: number
+		- CPU 占用 暴涨/极高
+		  logseq.order-list-type:: number
 	- FullGC 频繁
-	  logseq.order-list-type:: number
-	- CPU 占用 暴涨/极高
 	  logseq.order-list-type:: number
 	- 进程卡死
 	  logseq.order-list-type:: number
-- ## 内存溢出与内存泄露
-	-
-- ## 内存泄露
-	- 对象未正常释放，且垃圾回收器没有回收。
+-
 - ## 进程卡死
 	- > 发现某个 Java 程序在打印某一条日志之后，不再继续打印，似乎程序卡死，如何排查？
 	- 可能的原因：

@@ -22,9 +22,9 @@ alias:: [[Java Virtual Machine]]
 			- [[IBM J9 JVM]]
 		- [[JamVM]]
 		  logseq.order-list-type:: number
+	- [[JVM Troubleshooting]]
+	  logseq.order-list-type:: number
 - ## 命令行速查
-	- ``` sh
-	  # 查看使用的默认垃圾收集器
+	- # 查看使用的默认垃圾收集器
 	  java -XX:+PrintCommandLineFlags -version
-	  ```
 	-

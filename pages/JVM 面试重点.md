@@ -18,6 +18,7 @@ tags:: [[面试重点]], [[JVM]]
 	  logseq.order-list-type:: number
 		- 都有哪些参数？
 		  logseq.order-list-type:: number
-	- [[Java 进程线上问题排查]]
+	- JVM 问题排查
 	  logseq.order-list-type:: number
+		- [[JVM Troubleshooting]]
 -

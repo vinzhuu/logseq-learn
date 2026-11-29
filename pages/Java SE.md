@@ -14,6 +14,10 @@ tags:: [[Java]]
 	  logseq.order-list-type:: number
 	- [[Java SE API]]
 	  logseq.order-list-type:: number
+	- Java 开发主题:
+	  logseq.order-list-type:: number
+		- [[Java Serialization]]
+		  logseq.order-list-type:: number
 	- 原理:
 	  logseq.order-list-type:: number
 		- [[Java 如何查找 Class]]

@@ -1,7 +1,7 @@
-tags:: [[Java SE API]]
+tags:: [[Java]]
 ---
 
 - ## Roadmap
-	- [[Java SE API - Object: finalize()]]
+	- [[Java Interface - Serializable]]
 	  logseq.order-list-type:: number
 	- logseq.order-list-type:: number

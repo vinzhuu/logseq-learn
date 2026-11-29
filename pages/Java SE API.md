@@ -4,7 +4,11 @@ tags:: [[Java SE]]
 - ## Roadmap
 	- java.lang:
 	  logseq.order-list-type:: number
+		- [[Java Class - Object]]
+		  logseq.order-list-type:: number
 		- [[Java Iterable & Iterator]]
+		  logseq.order-list-type:: number
+		- [[Java Class - System]]
 		  logseq.order-list-type:: number
 	- java.util:
 	  logseq.order-list-type:: number
@@ -19,7 +23,5 @@ tags:: [[Java SE]]
 	- [[Java Network]]
 	  logseq.order-list-type:: number
 	- [[Java Security]]
-	  logseq.order-list-type:: number
-	- [[Java SE API - Object]]
 	  logseq.order-list-type:: number
 	- logseq.order-list-type:: number
