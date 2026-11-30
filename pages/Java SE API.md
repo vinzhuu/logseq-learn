@@ -6,8 +6,6 @@ tags:: [[Java SE]]
 	  logseq.order-list-type:: number
 		- [[Java Class - Object]]
 		  logseq.order-list-type:: number
-		- [[Java Iterable & Iterator]]
-		  logseq.order-list-type:: number
 		- [[Java Class - System]]
 		  logseq.order-list-type:: number
 	- java.util:

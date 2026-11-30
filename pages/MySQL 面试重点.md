@@ -6,6 +6,7 @@ tags:: [[面试重点]], [[MySQL]]
 	  logseq.order-list-type:: number
 		- MyISAM 与 Innodb 比较
 		  logseq.order-list-type:: number
+			- [[MySQL Store Engine Overview]]
 	- MySQL 数据类型：
 	  logseq.order-list-type:: number
 		- 都有哪些类型，用处

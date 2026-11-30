@@ -6,7 +6,7 @@ tags:: [[面试重点]], [[Java]], [[JVM]]
 	  logseq.order-list-type:: number
 		- 内存占用 暴涨/极高
 		  logseq.order-list-type:: number
-		- [[JVM OOM]]
+		- [[Java OOM]]
 		  logseq.order-list-type:: number
 		- 内存泄露
 		  logseq.order-list-type:: number

@@ -14,6 +14,8 @@ alias:: [[数据库]], [[Data Base]], [[DB]]
 	  logseq.order-list-type:: number
 	- 概念：
 	  logseq.order-list-type:: number
+		- [[Transaction]]
+		  logseq.order-list-type:: number
 		- [[MVCC]]
 		  logseq.order-list-type:: number
 - ## Index

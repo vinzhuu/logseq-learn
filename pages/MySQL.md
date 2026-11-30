@@ -31,6 +31,8 @@ tags:: [[RDBMS]], [[Database]]
 	  logseq.order-list-type:: number
 		- [[MySQL Server Log]]
 		  logseq.order-list-type:: number
+	- [[MySQL Program]]
+	  logseq.order-list-type:: number
 	- Tools
 	  logseq.order-list-type:: number
 		- [[MySQL Connector]]

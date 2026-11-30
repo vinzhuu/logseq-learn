@@ -84,6 +84,7 @@ tags:: [[Zsh]], [[环境变量]]
 			  $MINI_CONDA_HOME/Library/bin
 			  $MINI_CONDA_HOME/Scripts
 			  ```
+			- ==貌似 `/etc/paths.d/` 不支持环境变量表达式==
 		- 可以在 `/etc/zshrc` 中自定义一些命令。
 		  logseq.order-list-type:: number
 		  id:: 675f0ea9-ca8c-4ca9-aa66-fb6ca705c1f7

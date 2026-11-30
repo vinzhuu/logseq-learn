@@ -5,4 +5,12 @@ tags:: [[MySQL]]
 - ## Roadmap
 	- [[MySQL Index Type]]
 	  logseq.order-list-type:: number
+	- BTREE:
+	  logseq.order-list-type:: number
+		- [[InnoDB BTREE]]
+		  logseq.order-list-type:: number
+		- [[MyISAM BTREE]]
+		  logseq.order-list-type:: number
+	- HASH:
+	  logseq.order-list-type:: number
 		-

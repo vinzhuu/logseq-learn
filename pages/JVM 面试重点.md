@@ -20,5 +20,5 @@ tags:: [[面试重点]], [[JVM]]
 		  logseq.order-list-type:: number
 	- JVM 问题排查
 	  logseq.order-list-type:: number
-		- [[JVM Troubleshooting]]
+		- [[Java Troubleshooting]]
 -

@@ -1,7 +1,7 @@
-tags:: [[Java Class - HashMap]]
+tags:: [[Java Map]] 
 ---
 
-- ## 二者区别
+- ## HashMap 与 Hashtable
 	- | 对比项 | `HashMap` | `Hashtable` |
 	  | ---- | ---- | ---- |
 	  | 线程安全性 | 非线程安全 | 线程安全，内部方法基本都使用 `synchronized` 修饰 |
@@ -14,8 +14,13 @@ tags:: [[Java Class - HashMap]]
 	  | 底层数据结构 | JDK 8 以后采用“数组 + 链表 + 红黑树” | 采用“数组 + 链表”，没有红黑树机制 |
 	  | 冲突严重时的处理 | 链表长度达到 8 且数组长度至少为 64 时，链表树化；如果数组长度小于 64，则优先扩容 | 不支持链表树化 |
 	  | 哈希值处理 | 将 `hashCode()` 的高 16 位与低 16 位进行异或，减少哈希冲突 | 基本直接使用 key 的 `hashCode()` |
-	  | 目前的使用建议 | 单线程场景可使用；并发场景通常使用 `ConcurrentHashMap` | 属于遗留类，新代码中一般不建议使用 |
--
+	- ==最佳实践:==
+		- 单线程场景使用 `HashMap` , 并发场景通常使用 `ConcurrentHashMap` .
+		  logseq.order-list-type:: number
+		- `Hashtable` 属于遗留类，新代码中一般不建议使用.
+		  logseq.order-list-type:: number
+- ## HashMap 与 LinkedHashMap
+	-
 - ## 参考
 	- [JavaGuide - HashMap 和 Hashtable 的区别](https://javaguide.cn/java/collection/java-collection-questions-02.html#%E2%AD%90%EF%B8%8F-hashmap-%E5%92%8C-hashtable-%E7%9A%84%E5%8C%BA%E5%88%AB)
 	  logseq.order-list-type:: number
