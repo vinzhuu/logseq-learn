@@ -17,6 +17,7 @@ tags:: [[JavaScript]]
 	- JavaScript 以前采用 `Callback (回调/回调函数)`  实现异步.
 	- `Callback` 就是传递给另一个函数的函数, `Callback` 会在适当的时候被调用.
 		- 比如, `Event Handler` 就是一种 `Callback` .
+			- 参见: [[Web Event]]
 - ## Callback Hell (回调地狱)
 	- 现代的异步 API 都不再使用 Callback 来实现异步了.
 	- 因为, 当 Callback 内部也需要传入 Callback 时, 将会出现 Callback 的嵌套.

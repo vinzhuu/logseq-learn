@@ -9,26 +9,29 @@ tags:: [[Java]]
 		  logseq.order-list-type:: number
 		- [[Lock]]
 		  logseq.order-list-type:: number
-	- [[Java Concurrency Concept]]
+	- [[Java Concurrency Overview]]
 	  logseq.order-list-type:: number
-	- 并发执行：
+	- Threads
 	  logseq.order-list-type:: number
 		- [[Java Thread]]
 		  logseq.order-list-type:: number
+		- JDK 21+: [[Java Virtual Thread]]
+		  logseq.order-list-type:: number
+	- Executors
+	  logseq.order-list-type:: number
 		- [[Java Future]]
 		  logseq.order-list-type:: number
 		- [[Java Executor]]
 		  logseq.order-list-type:: number
-		- JDK 21+: [[Java Virtual Thread]]
-		  logseq.order-list-type:: number
-	- 并发容器：
+	- Concurrent Collections
 	  logseq.order-list-type:: number
 		- [[Java BlockingQueue]]
 		  logseq.order-list-type:: number
-	- Syntax:
+	- Synchronizers
 	  logseq.order-list-type:: number
 		- [[Java synchronized]]
 		  logseq.order-list-type:: number
-		- logseq.order-list-type:: number
+	- [[Java Concurrency Happens-before]]
+	  logseq.order-list-type:: number
 - ## Index
 	- logseq.order-list-type:: number

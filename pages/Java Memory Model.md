@@ -9,4 +9,7 @@ tags:: [[Java]]
 	- happens-before 规则：
 	  logseq.order-list-type:: number
 		- 保证 CPU 与 编译器的 **指令重排** ，不影响 **可见性** 与 **有序性** 。
--
+- ## Roadmap
+	- [[Java Happens-before Order]]
+	  logseq.order-list-type:: number
+	- logseq.order-list-type:: number

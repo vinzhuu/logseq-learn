@@ -9,13 +9,15 @@ tags:: [[Java Executor]]
 			- **任务运行机制** 包括: **线程使用 (thread use)** 、 **调度 (scheduling)** 等过程的细节。
 	- ### execute(Runnable command) 方法
 		- `execute(Runnable command)` 方法表示: 在未来某个时间执行给定的任务。
-			- 由 新线程 (new thread)、线程池中的线程 (pooled thread) 还是 调用 execute 的线程 (alling thread) 执行，由具体的 `Executor` 实现决定。
+			- 任务最终是由 新线程 (new thread) , 或者是线程池中的线程 (pooled thread) , 亦或是 调用 execute 的线程 (calling thread) 执行，由具体的 `Executor` 实现决定。
 		- 抛出异常：
-			- `RejectedExecutionException` : `command` 无法再被接收执行。
+			- `RejectedExecutionException` : `command` 无法再被接收执行时。
 			  logseq.order-list-type:: number
 				- 参见: [[Java Class - RejectedExecutionException]]
-			- `NullPointerException` : `command` 入参为 null。
+			- `NullPointerException` : `command` 入参为 null 时。
 			  logseq.order-list-type:: number
+	- ### Memory consistency effects
+		- 参见: [[Java Concurrency Happens-before]]
 	- ### Executor 并不要求执行必须是异步的
 		- 可以是异步执行: ==通常还是用来异步执行==
 			- ``` java

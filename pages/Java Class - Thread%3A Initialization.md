@@ -4,7 +4,7 @@ tags:: [[Java Class - Thread]]
 - ## 构造方法
 	- 参见: [Java SE 8 - Thread#Constructor](https://docs.oracle.com/javase/8/docs/api/java/lang/Thread.html#constructor.detail)
 	- Thread Class 有：
-		- 8 个 public 构造方法
+		- 8 个 public 构造方法。
 		  logseq.order-list-type:: number
 		- 1 个非 public 构造方法。
 		  logseq.order-list-type:: number

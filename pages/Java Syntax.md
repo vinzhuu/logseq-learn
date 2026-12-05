@@ -1,7 +1,7 @@
 tags:: [[Java]]
 ---
 
-- ## 学习路径
+- ## Roadmap
 	- 常用数据类型：
 	  logseq.order-list-type:: number
 		- [[Java Primitive Data Type]]
