@@ -92,18 +92,28 @@ tags:: [[Java Future]]
 				- 无视 `cancel()` 的返回值，而只用 `isCancelled()` **查询当前取消状态** 。
 				  logseq.order-list-type:: number
 - ## 等待任务完成，并获取计算结果：get()
-	- ``` java
-	  V get() throws InterruptedException, ExecutionException;
-	  
-	  V get(long timeout, TimeUnit unit)
-	          throws InterruptedException, ExecutionException, TimeoutException;
-	  ```
-	- 如果使用 Future 只是希望获得 **可取消性 (cancellability)** ，则：
-		- `get` 方法可以返回 `null` 。
-		  logseq.order-list-type:: number
-		- 接收计算结果的变量类型使用 `Future<?>` 。
-		  logseq.order-list-type:: number
-	-
+	- ### get()
+		- ``` java
+		  V get() throws InterruptedException, ExecutionException;
+		  ```
+		- 等待任务完成，并获取计算结果。
+		- 抛出的异常：
+			- logseq.order-list-type:: number
+	- ### get(long, TimeUnit)
+		- ``` java
+		  V get(long timeout, TimeUnit unit)
+		        throws InterruptedException, ExecutionException, TimeoutException;
+		  ```
+		- 等待任务完成，并获取计算结果。
+			- 如果超过 **给定的时间** 还没执行完成，则抛出 `TimeoutException` 异常。
+		- 抛出的异常：
+			- logseq.order-list-type:: number
+	- ### 如果不关心计算结果，只需要可取消性
+		- 如果使用 Future 只是希望获得 **可取消性 (cancellability)** ，则：
+			- `get` 方法可以返回 `null` 。
+			  logseq.order-list-type:: number
+			- 接收计算结果的变量类型使用 `Future<?>` 。
+			  logseq.order-list-type:: number
 - ## Memory consistency effects
 	- 参见: [[Java Concurrency Happens-before]]
 - ## 参考

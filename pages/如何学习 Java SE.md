@@ -13,6 +13,8 @@ tags:: [[Java SE]]
 - ## Roadmap
 	- [[如何学习 Java Concurrency]]
 	  logseq.order-list-type:: number
+	- [[如何学习 Java Exception]]
+	  logseq.order-list-type:: number
 - ## 学习进度
 	- 以 Java SE 8 为基础版本进行学习.
 	- ### [Java SE 8](https://docs.oracle.com/javase/8/)

@@ -2,7 +2,7 @@ tags:: [[Java]]
 ---
 
 - ## Roadmap
-	- 常用数据类型：
+	- 基本数据类型：
 	  logseq.order-list-type:: number
 		- [[Java Primitive Data Type]]
 		  logseq.order-list-type:: number
@@ -10,18 +10,26 @@ tags:: [[Java]]
 		  logseq.order-list-type:: number
 		- [[Java String & Character]]
 		  logseq.order-list-type:: number
-	- [[Java Operator]]
+	- 基本语法：
 	  logseq.order-list-type:: number
-	- [[Java Control Flow]]
-	  logseq.order-list-type:: number
-	- [[Java Generics]]
-	  logseq.order-list-type:: number
-	- [[Java Collection]]
-	  logseq.order-list-type:: number
-	- [[Java Exception]]
-	  logseq.order-list-type:: number
-	- Java 8 新特性：
-	  logseq.order-list-type:: number
-		- [[Java Lambda]]
+		- [[Java Operator]]
 		  logseq.order-list-type:: number
-		- logseq.order-list-type:: number
+		- [[Java Control Flow]]
+		  logseq.order-list-type:: number
+		- [[Java Exception]]
+		  logseq.order-list-type:: number
+	- 方法:
+	  logseq.order-list-type:: number
+		- JDK 8 +: [[Java Lambda]]
+		  logseq.order-list-type:: number
+	- 复杂数据类型：
+	  logseq.order-list-type:: number
+		- [[Java Collection]]
+		  logseq.order-list-type:: number
+	- 面向对象：
+	  logseq.order-list-type:: number
+		- [[Java Generics]]
+		  logseq.order-list-type:: number
+		- [[Java Functional Interface]]
+		  logseq.order-list-type:: number
+	-
