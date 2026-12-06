@@ -1,4 +1,4 @@
-tags:: [[Java Class - Object]]
+tags:: [[java.lang.Object]]
 ---
 
 - ## hashCode() 介绍
@@ -16,7 +16,7 @@ tags:: [[Java Class - Object]]
 		- 在 Java 程序的一次执行期间, 如果两个对象调用 `equals(Object)` 返回 `true` , 那么这两个对象分别调用 `hashCode()` 返回的值也应相等.
 		  logseq.order-list-type:: number
 			- ==这是为了保证把当前对象放入 Hash 类数据结构后, 该数据结构运行符合预期==
-		- 在 Java 程序的一次执行期间, 如果两个对象调用 `equals(Object)` 返回 `false` , 那么这两个对象分别调用 `hashCode()` 返回的值**不要求一定不相等** .
+		- 在 Java 程序的一次执行期间, 如果两个对象调用 `equals(Object)` 返回 `false` , 那么这两个对象分别调用 `hashCode()` 返回的值 **不要求一定不相等** .
 		  logseq.order-list-type:: number
 			- ==但最好保证良好的分布性, 以提高哈希表的性能.==
 		- 在 Java 程序的一次执行期间, 只要 `equals(Object)` 方法比较的信息没有发生修改, 同一个对象多次调用 `hashCode()` , 必须返回相同的 `int` 值.

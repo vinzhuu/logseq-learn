@@ -96,9 +96,24 @@ tags:: [[Java Future]]
 		- ``` java
 		  V get() throws InterruptedException, ExecutionException;
 		  ```
-		- 等待任务完成，并获取计算结果。
-		- 抛出的异常：
-			- logseq.order-list-type:: number
+		- 如果任务 **已完成**:
+		  logseq.order-list-type:: number
+			- 如果是 **正常完成** , 则直接返回计算结果.
+			  logseq.order-list-type:: number
+			- 如果是 **已被取消** , 则抛出 `CancellationException` .
+			  logseq.order-list-type:: number
+				- 参见: [[java.util.concurrent.CancellationException]]
+			- 如果是 **异常结束** , 则抛出 `ExecutionException` .
+			  logseq.order-list-type:: number
+				- 参见: [[java.util.concurrent.ExecutionException]]
+		- 如果任务还在 **执行中** ,  则调用方需等待任务完成:
+		  logseq.order-list-type:: number
+			- 如果最终是 **正常完成** , 则直接返回计算结果.
+			  logseq.order-list-type:: number
+			- 如果最终是 **已被取消** , 则抛出 `CancellationException` .
+			  logseq.order-list-type:: number
+			- 如果最终是 **异常结束** , 则抛出 `ExecutionException` .
+			  logseq.order-list-type:: number
 	- ### get(long, TimeUnit)
 		- ``` java
 		  V get(long timeout, TimeUnit unit)

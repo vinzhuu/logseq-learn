@@ -5,9 +5,9 @@ tags:: [[Java Thread]]
   id:: 6b02b962-f4a2-4410-906b-ec7bd9d5a5d1
 	- Creation:
 	  logseq.order-list-type:: number
-		- [[Java Class - Thread: instantiate, start & run]]
+		- [[java.lang.Thread: instantiate, start & run]]
 		  logseq.order-list-type:: number
-		- [[Java Class - Thread: Initialization]]
+		- [[java.lang.Thread: Initialization]]
 		  logseq.order-list-type:: number
 	- logseq.order-list-type:: number
 	- logseq.order-list-type:: number

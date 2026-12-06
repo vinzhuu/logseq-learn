@@ -1,4 +1,4 @@
-tags:: [[Java Class - Thread]]
+tags:: [[java.lang.Thread]]
 ---
 
 - ## 线程使用步骤
@@ -36,7 +36,7 @@ tags:: [[Java Class - Thread]]
 			- `run()` 方法内部：其实就是调用 `Runnable` 类型的成员变量 `target` 的 `run()` 方法。
 - ## 创建 Thread 实例：Thread 的构造方法
 	- 创建 Thread 实例，只需要调用 Thread 类的任一构造方法即可。
-		- 参见: [[Java Class - Thread: Initialization]]
+		- 参见: [[java.lang.Thread: Initialization]]
 	- 但是，我们创建 Thread 实例，通常是需要它去执行某个任务的。
 		- 所以，如果不给 Thread 实例指定任务，我们创建的 Thread 实例将没有意义。
 - ## 指定要执行的任务

@@ -1,4 +1,4 @@
-tags:: [[Java Class - Object]]
+tags:: [[java.lang.Object]]
 ---
 
 - ## equals() 介绍
@@ -19,7 +19,7 @@ tags:: [[Java Class - Object]]
 		- 每当重写 `equals()` 时, 必须保证同时重写 `hashCode()` 方法, 以保证:
 		  logseq.order-list-type:: number
 			- **相等的对象必须有相等的哈希码 (equal objects must have equal hash codes)**
-			- 参见: [[Java Class - Object: hashCode()]]
+			- 参见: [[java.lang.Object: hashCode()]]
 - ## 参考
 	- [Java SE 8 - Object#equals-java.lang.Object-](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html#equals-java.lang.Object-)
 	  logseq.order-list-type:: number

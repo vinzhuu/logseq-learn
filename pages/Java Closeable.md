@@ -51,7 +51,7 @@ tags:: [[Java IO]]
 			- 如果某个异常被抑制可能会带来问题, 就不要在 close() 中抛出它.
 			  logseq.order-list-type:: number
 				- 因为 `try-with-resources` 的 [[Java Suppressed Exception]] 机制会导致调用方无法直接捕获 try 块内部的异常.
-				- 如果这个异常是 `InterruptedException` ( [[Java InterruptedException]] ) 等不处理就会有问题的异常, 就可能会导致程序出错.
+				- 如果这个异常是 `InterruptedException` ( [[java.lang.InterruptedException]] ) 等不处理就会有问题的异常, 就可能会导致程序出错.
 		- #### 关于幂等性
 			- `Closeable` 的 `close()` 方法要求 [[幂等性]] , 即多次调用不会产生副作用.
 			- 而 `AutoCloseable` 的 `close()` 方法则不要求 [[幂等性]] , 多次调用可能会有副作用 (比如, 每次都会打印日志).
@@ -61,7 +61,7 @@ tags:: [[Java IO]]
 		- Java 早期 `FileInputStream` , `FileOutputStream` 等方法中, 有 `finalize()` 方法,
 			- 当 GC 回收流对象时，会调用它的 `finalize()` , `finalize()` 方法内部会调用 `close()` 方法 .
 		- 但是, GC 触发的时机不可预测, 所以并不可靠, 所以在 Java 9 之后被标记为 `deprecated` .
-			- 参见: [[Java Class - Object: finalize()]]
+			- 参见: [[java.lang.Object: finalize()]]
 	- ### Cleaner
 		- 现代 JDK 采用 `Cleaner` 机制来代替 `finalize()`.
 			- 当流对象被 GC 回收时，Cleaner 线程会在后台调用 `close0()` (native 方法) 关闭资源.

@@ -19,12 +19,42 @@ tags:: [[Java 后端面试]], [[面试重点]]
 		  logseq.order-list-type:: number
 		- 线上出现过故障
 		  logseq.order-list-type:: number
+	- ### 项目八股
+		- 线程池:
+		  logseq.order-list-type:: number
+			- 线程池参数?
+			  logseq.order-list-type:: number
+		- Redis
+		  logseq.order-list-type:: number
+			- Redis 都用到哪些数据结构?
+			  logseq.order-list-type:: number
+			- Redis 缓存一致性问题?
+			  logseq.order-list-type:: number
+			- Redis 缓存击穿, 穿透, 雪崩问题
+			  logseq.order-list-type:: number
+		- MySQL
+		  logseq.order-list-type:: number
+			- 处理过的 SQL 优化?
+			  logseq.order-list-type:: number
+		- Kafka
+		  logseq.order-list-type:: number
+			- 消息丢失
+			  logseq.order-list-type:: number
+			- 重复消费
+			  logseq.order-list-type:: number
+			- 消息积压
+			  logseq.order-list-type:: number
 	- ### Java
 		- Java 基础：
 		  logseq.order-list-type:: number
 			- equals 与 hashCode
 			  logseq.order-list-type:: number
 				- [[Identity, Equality & Hash]]
+				  logseq.order-list-type:: number
+				- [[java.lang.Object: equals()]]
+				  logseq.order-list-type:: number
+				- [[java.lang.Object: hashCode()]]
+				  logseq.order-list-type:: number
 			- 包装类型：
 			  logseq.order-list-type:: number
 				- 自动装箱与拆箱

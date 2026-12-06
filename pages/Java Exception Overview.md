@@ -5,6 +5,7 @@ tags:: [[Java Exception]]
 	- Exception 有如下几种:
 		- `Checked Exception` : 除 `Error` , `RuntimeException` 及 `这二者的子类` 之外的异常.
 		  logseq.order-list-type:: number
+			- 参见: [[Java Checked Exception]]
 			- 一个 **编写良好 (well-written)** 的应用程序, 应当 **预见这种异常, 并从中恢复** .
 				- (即, 捕获并处理, 以避免程序崩溃或带来不好的体验)
 			- 例如:
@@ -16,6 +17,7 @@ tags:: [[Java Exception]]
 		  logseq.order-list-type:: number
 			- `Error` : `Error` 及其子类.
 			  logseq.order-list-type:: number
+				- 参见: [[Java Error]]
 				- 应用程序外部的异常情况，应用程序 **通常无法预见或从中恢复** .
 				- 例如:
 					- 假设一个应用程序成功打开了一个文件用于输入，但由于硬件或系统故障而无法读取该文件。
@@ -23,6 +25,7 @@ tags:: [[Java Exception]]
 					- 应用程序可能会选择捕获此异常, 以便通知用户问题所在, 但程序打印堆栈跟踪并退出也可能是合理的。
 			- `Runtime Exception` : `RuntimeException` 及其子类.
 			  logseq.order-list-type:: number
+				- 参见: [[Java Runtime Exception]]
 				- 应用程序内部的异常情况，应用程序 **通常无法预见或从中恢复** .
 					- 它们通常表示 **编程错误** ，例如逻辑错误或 API 使用不当 .
 				- 例如:

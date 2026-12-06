@@ -1,4 +1,4 @@
-tags:: [[Java Class - Thread]]
+tags:: [[java.lang.Thread]]
 ---
 
 - ## 构造方法

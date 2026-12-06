@@ -6,7 +6,7 @@ tags:: [[Java Concurrency]]
 		- 线程的创建方式
 		  logseq.order-list-type:: number
 			- ==本质上是在问：创建线程实例其实就是调用构造方法，重点是如何指定线程任务。==
-			- [[Java Class - Thread: instantiate, start & run]]
+			- [[java.lang.Thread: instantiate, start & run]]
 		- 线程的生命周期
 		  logseq.order-list-type:: number
 		- 线程同步方式
