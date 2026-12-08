@@ -192,7 +192,7 @@ tags:: [[Java Executor]]
 					- `ThreadPoolExecutor` 类
 					  logseq.order-list-type:: number
 						- 提供了线程池的实现.
-						- 参见: [[Java Class - ThreadPoolExecutor]]
+						- 参见: [[java.util.concurrent.ThreadPoolExecutor]]
 					- `ForkJoinPool` 类
 					  logseq.order-list-type:: number
 					- `DelegatedExecutorService` 类

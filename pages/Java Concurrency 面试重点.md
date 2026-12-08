@@ -13,7 +13,7 @@ tags:: [[Java Concurrency]]
 		  logseq.order-list-type:: number
 		- 线程池
 		  logseq.order-list-type:: number
-			- [[Java Class - ThreadPoolExecutor]]
+			- [[java.util.concurrent.ThreadPoolExecutor]]
 			- 线程池流程及参数作用
 			  logseq.order-list-type:: number
 			- 参数设置最佳实践

@@ -116,7 +116,7 @@ tags:: [[java.lang.Thread]]
 				    init(group, target, name, stackSize);
 				  }
 				  ```
-				- 参见: [[Java Class - ThreadPoolExecutor]]
+				- 参见: [[java.util.concurrent.ThreadPoolExecutor]]
 - ## 参考
 	- [Java Tutorials - Defining and Starting a Thread](https://docs.oracle.com/javase/tutorial/essential/concurrency/runthread.html)
 	  logseq.order-list-type:: number

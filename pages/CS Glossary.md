@@ -1,4 +1,4 @@
-tags:: [[Glossary]]
+tags:: [[Glossary]], [[CS]] 
 ---
 
 - ## 复合词

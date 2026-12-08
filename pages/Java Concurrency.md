@@ -19,6 +19,12 @@ tags:: [[Java]]
 		  logseq.order-list-type:: number
 		- [[Java Thread Pool]]
 		  logseq.order-list-type:: number
+	- Locks
+	  logseq.order-list-type:: number
+		- [[java.util.concurrent.locks.LockSupport]]
+		  logseq.order-list-type:: number
+		- [[Java Synchronized]]
+		  logseq.order-list-type:: number
 	- Executors
 	  logseq.order-list-type:: number
 		- [[Java Future]]
@@ -31,7 +37,15 @@ tags:: [[Java]]
 		  logseq.order-list-type:: number
 	- Synchronizers
 	  logseq.order-list-type:: number
-		- [[Java synchronized]]
+		- [[Java Semaphore]]
+		  logseq.order-list-type:: number
+		- [`CountDownLatch`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CountDownLatch.html)
+		  logseq.order-list-type:: number
+		- [`CyclicBarrier`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CyclicBarrier.html)
+		  logseq.order-list-type:: number
+		- [`Phaser`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Phaser.html)
+		  logseq.order-list-type:: number
+		- [`Exchanger`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/Exchanger.html)
 		  logseq.order-list-type:: number
 	- [[Java Concurrency Happens-before]]
 	  logseq.order-list-type:: number

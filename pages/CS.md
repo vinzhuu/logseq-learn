@@ -44,4 +44,9 @@ tags:: [[Contents]]
 - ## [[Computer Graphics]]
 - ## [[Game Development]]
 - ## [[技术文章]]
+- ## 资源
+	- [[CS 学习资源]]
+	  logseq.order-list-type:: number
+	- [[Coding Music]]
+	  logseq.order-list-type:: number
 -

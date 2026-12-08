@@ -18,7 +18,7 @@ tags:: [[Java Exception]]
 	- 可用于处理该异常的 "东西" 的集合，是:
 		- 到达 **发生错误的方法** 所调用方法的 **有序列表 (ordered list)** .
 		- 这个有序列表,也被称为 **调用栈 (call stack)** .
-	- ![call-stack.png](../assets/call-stack_1796538965606_0.png){:height 470, :width 571}
+	- ![call-stack.png](../assets/call-stack_1796538965606_0.png){:height 240, :width 319}
 - ## Exception Handler (异常处理器) & Catch the Exception (捕获异常)
 	- **调用栈 (call stack)** 中的方法, 可能会包含 **处理异常的代码块** 。
 		- 这个代码块称为 **异常处理器 (Exception Handler)** 。

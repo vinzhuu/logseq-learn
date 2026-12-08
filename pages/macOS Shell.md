@@ -1,14 +1,13 @@
 tags:: [[macOS]], [[Shell]]
 ---
 
-- ==子目录==
-	- [[macOS 环境变量]]
+- ## Roadmap
+	- [[如何学习 macOS Shell]]
+	- [[macOS Environment Variable]]
+	  logseq.order-list-type:: number
 	- [[Zsh]]
-	- [[Warp]]
+	  logseq.order-list-type:: number
 	-
-- ## 官方资料
-	- Apple 历史文档
-		- [Shell Scripting Primer](https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/Introduction/Introduction.html)
 - ## Shell 类型
 	- macOS 内置了多种 Shell ，执行命令 `cat /etc/shells` 可以查看系统有哪些 Shell
 	- ```bash

@@ -16,6 +16,8 @@ tags:: [[Java]]
 		  logseq.order-list-type:: number
 		- [[Java Control Flow]]
 		  logseq.order-list-type:: number
+		- [[Java Enum]]
+		  logseq.order-list-type:: number
 		- [[Java Exception]]
 		  logseq.order-list-type:: number
 	- 方法:

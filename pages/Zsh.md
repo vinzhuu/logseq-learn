@@ -1,15 +1,16 @@
 tags:: [[Unix-like Shell]]
 ---
 
-- ==子目录==
-	- [[Oh My Zsh]]
-	- [[zsh 缩短用户名和路径的配置]]
-- ---
-- ## 学习路径
+- [官网](https://zsh.sourceforge.io/)
+- 如果要编写脚本，建议不要选 Zsh ，因为它不兼容 [[Bash]] ，可移植性不好
+- ## Roadmap
 	- [[Zsh 环境变量]]
 	  logseq.order-list-type:: number
-- ## 官方资料
-	- [官网](https://zsh.sourceforge.io/)
-- ## 优点与缺点
-	- 如果要编写脚本，建议不要选 Zsh ，因为它不兼容 [[Bash]] ，可移植性不好
+	- Config:
+	  logseq.order-list-type:: number
+		- [[zsh 缩短用户名和路径的配置]]
+		  logseq.order-list-type:: number
+	- [[Oh My Zsh]]
+	  logseq.order-list-type:: number
 -
+- https://www.freecodecamp.org/chinese/news/how-to-configure-your-macos-terminal-with-zsh-like-a-pro/

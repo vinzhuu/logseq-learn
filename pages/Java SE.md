@@ -42,11 +42,12 @@ tags:: [[Java]]
 	  logseq.order-list-type:: number
 	-
 - ## Index
-	- [Java SE 8 API Specification](https://docs.oracle.com/javase/8/docs/api/index.html)
-	  logseq.order-list-type:: number
-	- [Java SE Specifications](https://docs.oracle.com/javase/specs/)
+	- [[Java SE Specification]]
 	  logseq.order-list-type:: number
 	- [[JDK Tools]]
 	  logseq.order-list-type:: number
--
+	- API:
+	  logseq.order-list-type:: number
+		- [Java SE 8 API Specification](https://docs.oracle.com/javase/8/docs/api/index.html)
+		  logseq.order-list-type:: number
 -

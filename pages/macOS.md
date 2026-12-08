@@ -1,20 +1,28 @@
 tags:: [[Deployment]], [[Unix]], [[Apple Dev]], [[OS]] 
 ---
 
-- ==子目录==
-	- [[macOS 历史]]
-	- [[macOS 快捷键]]
-	- [[macOS File System]]
-	- [[macOS Shell]]
-	- [[Homebrew]]
+- ## Roadmap
+	- [[如何学习 macOS]]
+	- Concept:
+	  logseq.order-list-type:: number
+		- [[macOS 历史]]
+		  logseq.order-list-type:: number
+	- Usage:
+	  logseq.order-list-type:: number
+		- [[macOS 快捷键]]
+		  logseq.order-list-type:: number
+	- OS:
+	  logseq.order-list-type:: number
+		- [[macOS File System]]
+		  logseq.order-list-type:: number
+		- [[macOS Shell]]
+		  logseq.order-list-type:: number
+	- Package Manager
+	  logseq.order-list-type:: number
+		- [[Homebrew]]
+		  logseq.order-list-type:: number
 	- macOS 使用异常:
+	  logseq.order-list-type:: number
 		- [[macOS 常见问题]]
 		- [[macOS 更新异常]]
-- ---
-- # macOS
-	- ## 官方资料
-		- [macOS repo](https://github.com/apple-oss-distributions/distribution-macOS/tree/macos-132)
-		- [macOS 归档文档](https://developer.apple.com/library/archive/navigation/)
-	- ## 第三方资料
-		- [macOS 教程 - Jamf 100 Course](https://docs.jamf.com/customer-education/jamf-100-course/5.0/Introduction.html)
-- ---
+-

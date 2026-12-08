@@ -1,4 +1,4 @@
-alias:: [[macOS environment variable]]
+alias:: [[macOS 环境变量]]
 tags:: [[macOS]], [[环境变量]], [[Unix-like 环境变量]] 
 ---
 

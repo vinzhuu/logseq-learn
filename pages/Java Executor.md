@@ -8,7 +8,7 @@ tags:: [[Java Concurrency]]
 	  logseq.order-list-type:: number
 	- ThreadPoolExecutor
 	  logseq.order-list-type:: number
-		- [[Java Class - ThreadPoolExecutor]]
+		- [[java.util.concurrent.ThreadPoolExecutor]]
 		  logseq.order-list-type:: number
 		- [[Java Class - ScheduledThreadPoolExecutor]]
 		  logseq.order-list-type:: number

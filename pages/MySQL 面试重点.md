@@ -52,14 +52,17 @@ tags:: [[面试重点]], [[MySQL]]
 	  logseq.order-list-type:: number
 		- ACID
 		  logseq.order-list-type:: number
+			- [[ACID]]
 		- 事务并发导致的问题？
 		  logseq.order-list-type:: number
 		- 事务隔离级别
 		  logseq.order-list-type:: number
-		- 可重复读与读已提交的区别
-		  logseq.order-list-type:: number
-		- 隔离级别原理
-		  logseq.order-list-type:: number
+			- 隔离级别原理
+			  logseq.order-list-type:: number
+			- 可重复读与读已提交的区别
+			  logseq.order-list-type:: number
+			- 可重复读如何避免幻读问题?
+			  logseq.order-list-type:: number
 		- MVCC
 		  logseq.order-list-type:: number
 - ## 参考

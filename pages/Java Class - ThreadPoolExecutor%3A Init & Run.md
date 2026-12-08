@@ -1,4 +1,4 @@
-tags:: [[Java Class - ThreadPoolExecutor]]
+tags:: [[java.util.concurrent.ThreadPoolExecutor]]
 ---
 
 - ## ThreadPoolExecutor 的构造方法

@@ -6,7 +6,7 @@ tags:: [[Java Thread]], [[Thread Pool]], [[Java Concurrency]]
 	  logseq.order-list-type:: number
 	- ThreadPoolExecutor：
 	  logseq.order-list-type:: number
-		- [[Java Class - ThreadPoolExecutor]]
+		- [[java.util.concurrent.ThreadPoolExecutor]]
 		  logseq.order-list-type:: number
 		- [[Java Class - RejectedExecutionHandler]]
 		  logseq.order-list-type:: number
