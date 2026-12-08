@@ -4,6 +4,8 @@ tags:: [[Java Concurrency]]
 - ## Roadmap
 	- Synchronized:
 	  logseq.order-list-type:: number
+		- [[]]
+		  logseq.order-list-type:: number
 		- https://docs.oracle.com/javase/tutorial/essential/concurrency/sync.html
 		  logseq.order-list-type:: number
 	- Monitor:

@@ -8,6 +8,8 @@ tags:: [[OS]]
 		- [OSTEP - 中文版目录](https://itanken.github.io/ostep-chinese/)
 	- ### CMU：CS:APP
 		- 官网：[Computer Systems: A Programmer's Perspective](https://csapp.cs.cmu.edu/)
+			- 教材没有公开，需付费购买
+			- GitHub 上公开资源: [CS:APP 3rd](https://mozilla.github.io/pdf.js/web/viewer.html?file=https:%2F%2Fraw.githubusercontent.com%2FSorosliu1029%2FBooks%2Fmaster%2FComputer%2520Systems%2520A%2520Programmers%2520Perspective%2520%25283rd%2529.pdf&utm_source=chatgpt.com)
 		- 课程视频：
 			- 英语中字：[2015 CMU 15-213 CSAPP 深入理解计算机系统 课程视频](https://www.bilibili.com/video/BV1iW411d7hd/)
 			  logseq.order-list-type:: number
