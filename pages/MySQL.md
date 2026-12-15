@@ -17,9 +17,15 @@ tags:: [[RDBMS]], [[Database]]
 		  logseq.order-list-type:: number
 		- [[MySQL SQL]]
 		  logseq.order-list-type:: number
-		- [[MySQL Index]]
+		- [[MySQL Stored Object]]
 		  logseq.order-list-type:: number
+		- [[MySQL Function]]
+		  logseq.order-list-type:: number
+	- Store:
+	  logseq.order-list-type:: number
 		- [[MySQL Store Engine]]
+		  logseq.order-list-type:: number
+		- [[MySQL Index]]
 		  logseq.order-list-type:: number
 	- Tx & Lock
 	  logseq.order-list-type:: number

@@ -118,7 +118,7 @@ tags:: [[Java 后端面试]], [[面试重点]]
 		- [[设计模式面试重点]]
 - ## P1
 	- ### 框架
-		- [[Spring 面试重点]]
+		- [[Spring Framework 面试重点]]
 		- [[Spring Boot 面试重点]]
 		- [[MyBatis 面试重点]]
 	- ### 微服务

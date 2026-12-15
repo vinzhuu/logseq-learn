@@ -1,4 +1,7 @@
-## 官方文档怎么使用
+tags:: [[Spring Boot]]
+---
+
+- ## 官方文档怎么使用
 	- ### 学习 Spring Boot 的使用
 		- 以 2.3.4.RELEASE 为例
 		- 参考文档: [Spring Boot Docs](https://docs.spring.io/spring-boot/docs/) > [Spring Boot Docs - 2.3.4.RELEASE Reference](https://docs.spring.io/spring-boot/docs/2.3.4.RELEASE/reference/) > 建议看这个多页 html 版本: [Multi-page HTML](https://docs.spring.io/spring-boot/docs/2.3.4.RELEASE/reference/html/)
@@ -98,7 +101,5 @@
 		- Spring Boot 在升级时，可能一些 properties 会被改名或移除。spring-boot-properties-migrator 可以帮助做出诊断，并在运行时做一些临时性的 properties 迁移。
 		- ==该工具用得不多，无需深入了解==
 -
-	-
-	-
 - ## 参考
 	-

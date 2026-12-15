@@ -9,10 +9,13 @@ tags:: [[Spring Cloud]], [[Spring Cloud Alibaba]]
 	- 参见: [Spring Cloud Alibaba - 版本说明](https://github.com/alibaba/spring-cloud-alibaba/wiki/%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
 	- 目前 Spring Boot 版本可以分为如下几类：
 		- Spring Boot 3.0
+		  logseq.order-list-type:: number
 		- Spring Boot 2.7~2.4
+		  logseq.order-list-type:: number
 		- Spring Boot 2.4 以下版本
+		  logseq.order-list-type:: number
 	- 这三类版本差别较大，需要分别进行适配。
-	- [阿里云云原生应用脚手架](https://start.aliyun.com/bootstrap.html)
+	- [阿里云云原生应用脚手架](https://start.aliyun.com/bootstrap.html) (若页面空白，记得关闭屏蔽广告插件)
 		- (2025-01-11 截图)，可以看到大家常用的 Spring Boot 版本。
 		- ![image.png](../assets/image_1736579626156_0.png){:height 315, :width 738}
 - ## 前司实践
@@ -114,7 +117,7 @@ tags:: [[Spring Cloud]], [[Spring Cloud Alibaba]]
 		- ``` xml
 		  <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 		           xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-		      <modelVersion>4.0.0</modelVersion>
+		    <modelVersion>4.0.0</modelVersion>
 		  
 		      <groupId>xxx</groupId>
 		      <artifactId>xxx-parent</artifactId>

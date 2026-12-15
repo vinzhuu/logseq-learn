@@ -19,9 +19,15 @@ tags:: [[Cluster]], [[Distributed System]], [[Microservice]]
 		- 如：Redis Cluster 分片存储数据。
 	- ==我们日常说的 **集群**，应该更多时候是指 **狭义的集群** ==
 - ## 三者的区别
-	- Distributed System：说的是系统架构，强调多个节点的协作。
-	- Cluster：说的是部署形态，且多数时候强调各个节点 **职责相似** 。
+	- `Distributed System` 是一个比较宽泛的概念，指：
+	  logseq.order-list-type:: number
+		- > 多个 **独立** 的计算机节点，通过 **网络** 进行通信和协作，对外 **共同提供某种服务** 的系统。
+	- `Cluster` 的一种特殊的 `Distributed System` , 相比 `Distributed System` , 它进一步强调: 
+	  logseq.order-list-type:: number
+		- > 多个计算节点具有明确的 **成员关系** ，并通过统一的 **管理机制** 组织和协调。
+	- 说的是部署形态，且多数时候强调各个节点 **职责相似** 。
 	- Microservice：说的是应用架构风格，强调业务系统的服务拆分，实现各个服务独立开发与部署。
+-
 - ## 示例
 	- | 系统架构 | 分布式系统 | 广义集群 | 狭义集群 | 微服务 |
 	  | 单体应用，部署在一台服务器 | 否 | 否 | 否 | 否 |
