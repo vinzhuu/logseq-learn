@@ -1,7 +1,7 @@
 tags:: [[Contents]]
 ---
 
-- ## 科学
+- ## 自然科学
 	- [[CS]]
 	  logseq.order-list-type:: number
 	- [[Math]]
@@ -12,11 +12,15 @@ tags:: [[Contents]]
 	  logseq.order-list-type:: number
 	- [[Astronomy]]
 	  logseq.order-list-type:: number
-- ## 社科
+- ## 社会科学
 	- [[Philosophy]]
 	  logseq.order-list-type:: number
 	- [[Law]]
 	  logseq.order-list-type:: number
+	- 经济相关：
+	  logseq.order-list-type:: number
+		- [[Accounting]]
+		  logseq.order-list-type:: number
 - ## 语言
 	- [[English]]
 	  logseq.order-list-type:: number

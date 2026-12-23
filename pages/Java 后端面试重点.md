@@ -12,7 +12,6 @@ tags:: [[Java 后端面试]], [[面试重点]]
 			- 数据量
 			  logseq.order-list-type:: number
 			- 用户总量
-			  logseq.order-list-type:: number
 			- 订阅用户数
 			  logseq.order-list-type:: number
 		- 处理过的问题

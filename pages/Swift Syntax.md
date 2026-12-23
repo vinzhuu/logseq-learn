@@ -43,7 +43,7 @@ tags:: [[Swift]]
 		  logseq.order-list-type:: number
 	- 异步编程:
 	  logseq.order-list-type:: number
-		- [[Swift Async]]
+		- [[Swift Concurrency]]
 	- [[Swift Memory Safety]]
 	  logseq.order-list-type:: number
 	- [[Swift Macro]]

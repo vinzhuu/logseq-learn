@@ -1,4 +1,4 @@
-tags:: [[Program Language Syntax]]
+tags:: [[Program Language Glossary]]
 ---
 
 - `Associativity` 可翻译为 **结合性** , 表示的是 **当优先级相同时，运算符的结合方向。**

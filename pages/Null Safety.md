@@ -1,4 +1,4 @@
-tags:: [[Program Language Syntax]] 
+tags:: [[Program Language Glossary]] 
 ---
 
 - ## Null dereference error
