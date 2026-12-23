@@ -3,5 +3,5 @@ tags:: [[OS]], [[Process]]
 ---
 
 - ## Roadmap
-	- [[IPC Type]]
+	- [[IPC Model]]
 	  logseq.order-list-type:: number

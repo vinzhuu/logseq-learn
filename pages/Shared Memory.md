@@ -1,4 +1,4 @@
-tags:: [[IPC Type]], [[Memory]]
+tags:: [[IPC Model]], [[Memory]]
 alias:: [[共享内存]]
 ---
 

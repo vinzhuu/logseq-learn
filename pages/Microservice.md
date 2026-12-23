@@ -7,8 +7,6 @@ tags:: [[System Design]]
 	  logseq.order-list-type:: number
 	- 概念：
 	  logseq.order-list-type:: number
-		- [[Microservice Concept]]
-		  logseq.order-list-type:: number
 		- [[Distributed System, Cluster & Microservice]]
 		  logseq.order-list-type:: number
 	- 框架：

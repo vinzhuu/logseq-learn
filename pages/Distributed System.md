@@ -6,8 +6,6 @@ alias:: [[分布式系统]]
 	- [[如何学习 Distributed System]]
 	- 概念：
 	  logseq.order-list-type:: number
-		- [[Distributed System Concept]]
-		  logseq.order-list-type:: number
 		- [[Distributed System, Cluster & Microservice]]
 		  logseq.order-list-type:: number
 	- 关键理论：
