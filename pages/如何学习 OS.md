@@ -15,7 +15,9 @@ tags:: [[OS]]
 		- [OSTEP - 中文版目录](https://itanken.github.io/ostep-chinese/)
 	- ### MIT：Principles of Computer System Design: An Introduction
 		- [Principles of Computer System Design: An Introduction](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/)
-			- 教材：[Open Textbook](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/pages/open-textbook/)
+			- 教材：[Open Textbook](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/resources/mitres6_033_s09_textbook_pdf/)
+			- 开放教材：
+				- [Principles of Computer System Design (Saltzer and Kaashoek)](https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Principles_of_Computer_System_Design_%28Saltzer_and_Kaashoek%29)
 	- ### MIT：The Missing Semester of Your CS Education
 		- [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
 	- ### 南京大学：jyy

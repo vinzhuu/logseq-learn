@@ -3,5 +3,5 @@ tags:: [[CS Glossary]]
 ---
 
 - ## Roadmap
-	- [[Concurrency, Parallelism & Sequential Execution]]
+	- [[Concurrency, Parallelism & Serial Execution]]
 	  logseq.order-list-type:: number

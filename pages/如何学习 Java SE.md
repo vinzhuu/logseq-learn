@@ -13,6 +13,8 @@ tags:: [[Java SE]]
 - ## Roadmap
 	- [[如何学习 Java Concurrency]]
 	  logseq.order-list-type:: number
+	- [[如何学习 Java Collection]]
+	  logseq.order-list-type:: number
 	- [[如何学习 Java Exception]]
 	  logseq.order-list-type:: number
 - ## 学习进度
@@ -32,6 +34,8 @@ tags:: [[Java SE]]
 			- [Java SE 8 Documentation](https://docs.oracle.com/javase/8/docs/)
 			  logseq.order-list-type:: number
 			- [Java SE 8 Tutorials](https://docs.oracle.com/javase/tutorial/)
+			  logseq.order-list-type:: number
+			- [Java SE 8 Platform Overview](https://docs.oracle.com/javase/8/docs/technotes/guides/)
 			  logseq.order-list-type:: number
 		- [dev.java](https://dev.java/)
 		  logseq.order-list-type:: number

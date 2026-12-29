@@ -30,7 +30,7 @@ tags:: [[Atomicity]]
 				- 要么完全发生在它之后。
 				  logseq.order-list-type:: number
 			- ==即各个 **原子动作 (Atomic Action)** 达到 **串行** 的效果 (虽然实际执行时不一定是串行)==
-				- 参见: [[Sequential Execution]]
+				- 参见: [[Serial execution]]
 	- | 对比 | All-or-nothing atomicity | Before-or-after atomicity |
 	  | ---- | ---- | ---- |
 	  | 解决的问题 | 异常、崩溃导致 **原子动作** 只完成一部分 | 多个 **原子动作** 交错执行，互相干扰 |

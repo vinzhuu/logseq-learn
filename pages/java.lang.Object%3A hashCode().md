@@ -8,7 +8,7 @@ tags:: [[java.lang.Object]]
 		  ```
 	- 返回对象的 `hash code` .
 		- 这是为了便于使用 `hash table` (哈希表) .
-		- 如 [[Java Class - HashMap]] .
+		- 如 [[java.util.HashMap]] .
 - ## hashCode() 的默认实现
 	- 默认实现: 将对象的 **内部地址 (internal address)** 转为一个 `integer` .
 - ## hashCode() 的约定

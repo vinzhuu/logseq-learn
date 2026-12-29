@@ -1,4 +1,4 @@
-tags:: [[Java Class - HashMap]]
+tags:: [[java.util.HashMap]]
 ---
 
 - ## 存在的问题

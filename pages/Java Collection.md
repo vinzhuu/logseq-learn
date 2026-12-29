@@ -1,9 +1,9 @@
 tags:: [[Java]]
-alias:: [[Java Collections Framework]] 
 ---
 
 - ## Roadmap
-	- [[Java Collection Overview]]
+	- [[如何学习 Java Collection]]
+	- [[Java Collections Framework]]
 	  logseq.order-list-type:: number
 	- Collection 接口:
 	  logseq.order-list-type:: number

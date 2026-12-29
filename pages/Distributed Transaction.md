@@ -1,4 +1,4 @@
-tags:: [[Transaction]]
+tags:: [[Transaction]], [[Distributed System]] 
 alias:: [[分布式事务]]
 ---
 

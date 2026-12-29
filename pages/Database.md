@@ -2,6 +2,7 @@ alias:: [[数据库]], [[Data Base]], [[DB]]
 ---
 
 - ## Roadmap
+	- [[如何学习 Database]]
 	- 数据库类型：
 	  logseq.order-list-type:: number
 		- [[RDBMS]]
@@ -14,7 +15,7 @@ alias:: [[数据库]], [[Data Base]], [[DB]]
 	  logseq.order-list-type:: number
 	- 概念：
 	  logseq.order-list-type:: number
-		- [[Transaction]]
+		- [[Database Transaction]]
 		  logseq.order-list-type:: number
 		- [[MVCC]]
 		  logseq.order-list-type:: number

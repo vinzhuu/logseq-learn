@@ -13,4 +13,10 @@ tags:: [[System Design]]
 	- ### 代码质量
 		- [《重构 改善既有代码的设计第二版》中文版](https://book-refactoring2.ifmicro.com/)
 		  logseq.order-list-type:: number
+	- ### 面试
+		- [System Design Interview](https://www.systemdesigninterview.com/)
+		  logseq.order-list-type:: number
+	- ### 产品经理视角
+		- [《Swipe to Unlock》](https://swipetounlock.com/index.html)
+		  logseq.order-list-type:: number
 -
