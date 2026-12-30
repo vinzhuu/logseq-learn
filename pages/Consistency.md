@@ -7,6 +7,8 @@ alias:: [[一致性]]
 - ## Roadmap
 	- [[Consistency Concept]]
 	  logseq.order-list-type:: number
+	- Consistency & Correctness
+	  logseq.order-list-type:: number
 	- 几种一致性：
 	  logseq.order-list-type:: number
 		- Linearizability

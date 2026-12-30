@@ -1,4 +1,4 @@
-tags:: [[Concurrency]], [[Parallelism]], [[Serial execution]]
+tags:: [[Concurrency]], [[Parallelism]], [[Serial Execution]]
 ---
 
 - ## Concurrency, Parallelism & Serial Execution
