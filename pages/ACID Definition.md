@@ -21,7 +21,7 @@ tags:: [[ACID]]
 - ## Durability
 	-
 - ## Consistency
-	-
+- ##
 - ## 参考
 	- [MySQL Glossary - ACID](https://dev.mysql.com/doc/refman/8.4/en/glossary.html#glos_acid)
 	  logseq.order-list-type:: number

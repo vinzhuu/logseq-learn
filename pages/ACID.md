@@ -2,6 +2,6 @@ tags:: [[Transaction]]
 ---
 
 - ## Roadmap
-	- [[ACID Concept]]
+	- [[ACID Definition]]
 	  logseq.order-list-type:: number
 -

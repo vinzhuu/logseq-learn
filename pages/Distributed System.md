@@ -12,7 +12,7 @@ alias:: [[分布式系统]]
 	  logseq.order-list-type:: number
 		- [[CAP Theorem]]
 		  logseq.order-list-type:: number
-		- [[BASE Design Philosophy]]
+		- [[BASE]]
 		  logseq.order-list-type:: number
 	- [[Distributed Lock]]
 	  logseq.order-list-type:: number

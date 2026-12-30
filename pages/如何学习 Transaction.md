@@ -2,6 +2,7 @@ tags:: [[Transaction]]
 ---
 
 - ## 资料
+	- 参见 [[如何学习 Database]]
 	- 论文
 	  logseq.order-list-type:: number
 		- [The Transaction Concept: Virtues and Limitations - Jim Gray (原始版本)](https://web.stanford.edu/class/archive/cs/cs240/cs240.1106/readings/Gray81.pdf)
@@ -14,5 +15,9 @@ tags:: [[Transaction]]
 		  logseq.order-list-type:: number
 	- 书籍:
 	  logseq.order-list-type:: number
-		- 参见 [[如何学习 Database]]
--
+	- 访谈
+	  logseq.order-list-type:: number
+		- [Jim Gray, 1998 ACM Turing Award Recipient](https://www.youtube.com/watch?v=U3eo49nVxcA)
+		  logseq.order-list-type:: number
+			- B 站搬运：[[图灵奖得主访谈]1998_Jim Gray_数据库与事务处理](https://www.bilibili.com/video/BV1yY41157sr/)
+		- logseq.order-list-type:: number
