@@ -4,9 +4,7 @@ tags:: [[System Design]], [[CS Glossary]]
 
 - ## Roadmap
 	- [[如何学习 Transaction]]
-	- [[Transaction Definition]]
-	  logseq.order-list-type:: number
-	- [[ACID]]
+	- [[Transaction Concept]]
 	  logseq.order-list-type:: number
 	- 不同范围的事务：
 	  logseq.order-list-type:: number

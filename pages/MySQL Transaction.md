@@ -1,4 +1,4 @@
-tags:: [[MySQL]], [[Transaction]] 
+tags:: [[MySQL]], [[Database Transaction]] 
 ---
 
 - ## 问题点
