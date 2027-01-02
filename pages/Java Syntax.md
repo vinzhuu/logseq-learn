@@ -16,13 +16,11 @@ tags:: [[Java]]
 		  logseq.order-list-type:: number
 		- [[Java Control Flow]]
 		  logseq.order-list-type:: number
+		- [[Java Object]]
+		  logseq.order-list-type:: number
 		- [[Java Enum]]
 		  logseq.order-list-type:: number
 		- [[Java Exception]]
-		  logseq.order-list-type:: number
-	- 方法:
-	  logseq.order-list-type:: number
-		- JDK 8 +: [[Java Lambda]]
 		  logseq.order-list-type:: number
 	- 复杂数据类型：
 	  logseq.order-list-type:: number
@@ -32,6 +30,12 @@ tags:: [[Java]]
 	  logseq.order-list-type:: number
 		- [[Java Generics]]
 		  logseq.order-list-type:: number
-		- [[Java Functional Interface]]
+	- Lambda & Method Reference：
+	  logseq.order-list-type:: number
+		- JDK 8 +: [[Java Lambda Expression]]
+		  logseq.order-list-type:: number
+		- JDK 8 +: [[Java Method Reference]]
+		  logseq.order-list-type:: number
+		- JDK 8 +: [[Java Functional Interface]]
 		  logseq.order-list-type:: number
 	-

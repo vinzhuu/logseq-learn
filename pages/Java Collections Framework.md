@@ -8,7 +8,7 @@ tags:: [[Java Collection]]
 	  logseq.order-list-type:: number
 		- Java SE 5：引入了 **泛型** ( [[Java Generics]] )
 		  logseq.order-list-type:: number
-		- Java SE 8：引入了 **Lambda 表达式**  ( [[Java Lambda]] ) 和 **interface 的默认方法** 
+		- Java SE 8：引入了 **Lambda 表达式**  ( [[Java Lambda Expression]] ) 和 **interface 的默认方法** 
 		  logseq.order-list-type:: number
 	- ==其实每个 JDK 版本都对 Collections Framework 有更改==
 - ## Collections Framework 组成

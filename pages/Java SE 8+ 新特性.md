@@ -2,12 +2,18 @@ tags:: [[Java]]
 ---
 
 - ## Java 8
-	- [[Java Lambda]]
+	- Lambda & Method Reference:
 	  logseq.order-list-type:: number
-	- [[Java Functional Interface]]
+		- [[Java Lambda Expression]]
+		  logseq.order-list-type:: number
+		- [[Java Method Reference]]
+		  logseq.order-list-type:: number
+		- [[Java Functional Interface]]
+		  logseq.order-list-type:: number
+	- JDK:
 	  logseq.order-list-type:: number
-	- [[Java Compact Profile]]
-	  logseq.order-list-type:: number
+		- [[Java Compact Profile]]
+		  logseq.order-list-type:: number
 - ## Java 9
 	-
 - ## Java 17

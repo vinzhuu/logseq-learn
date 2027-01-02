@@ -46,7 +46,7 @@ tags:: [[java.lang.Thread]]
 		- ==注意：==
 			- Thread 类只有构造方法可以设置 `target` ，不存在实例方法可以设置 `target` 。
 			- 所以，不要想着创建实例时不指定 `target` ，之后再指定。
-		- 一般我们就是用如下构造函数，只需要传入一个参数：“实现 `Runnable` 接口” 的类的实例。(参见: [[Java Interface - Runnable]] )
+		- 一般我们就是用如下构造函数，只需要传入一个参数：“实现 `Runnable` 接口” 的类的实例。(参见: [[java.lang.Runnable]] )
 			- ``` java
 			  public Thread(Runnable target) {
 			    init(null, target, "Thread-" + nextThreadNum(), 0);
